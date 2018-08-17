@@ -3,3 +3,4 @@ Code Snippets for the Builder Template Categories plugin:
 * [Add a new integration via filter](https://gist.github.com/deckerweb/cae6d2703400601e2e78be3a27e93cfb)
 * [Change capability via filter](https://gist.github.com/deckerweb/89f5f8d2b8d31073401a80ef6d0f10dc)
 * [Remove one or more integrations](https://gist.github.com/deckerweb/07416fe610ed992650cbadfb77c5ee74)
+* [Tweak arguments of one or more integrations](https://gist.github.com/deckerweb/cecc4d34f7d9f8c08bf44a855a9e4954)
