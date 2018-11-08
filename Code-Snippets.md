@@ -4,3 +4,4 @@ Code Snippets for the Builder Template Categories plugin:
 * [Change capability via filter](https://gist.github.com/deckerweb/89f5f8d2b8d31073401a80ef6d0f10dc)
 * [Remove one or more integrations](https://gist.github.com/deckerweb/07416fe610ed992650cbadfb77c5ee74)
 * [Tweak arguments of one or more integrations](https://gist.github.com/deckerweb/cecc4d34f7d9f8c08bf44a855a9e4954)
+* [Make the taxonomy public](https://gist.github.com/deckerweb/714869320ead554f4e058ea2525a986e) - Caution: you need to be aware of the consequences!
