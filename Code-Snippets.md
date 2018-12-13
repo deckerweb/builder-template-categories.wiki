@@ -5,3 +5,4 @@ Code Snippets for the Builder Template Categories plugin:
 * [Remove one or more integrations](https://gist.github.com/deckerweb/07416fe610ed992650cbadfb77c5ee74)
 * [Tweak arguments of one or more integrations](https://gist.github.com/deckerweb/cecc4d34f7d9f8c08bf44a855a9e4954)
 * [Make the taxonomy public](https://gist.github.com/deckerweb/714869320ead554f4e058ea2525a986e) - Caution: you need to be aware of the consequences!
+* [Disable "Builder Template Category" taxonomy for the WP Real Categories Management (RCL) plugin - only for Elementor My Templates post type](https://gist.github.com/deckerweb/01829da4f0501baaf07d61f5a5afe4e8)
