@@ -1,3 +1,5 @@
+> Historical reference / Historische Referenz. For version 1.9.0, see the current [English guide](English) or [deutsche Anleitung](Deutsch). Older snippets and integrations may no longer apply.
+
 ## Question: The category counter displays wrong number?
 
 ### Answer:

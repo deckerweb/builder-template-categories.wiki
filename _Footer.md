@@ -1,4 +1,1 @@
-
-***
-Plugin: Builder Template Categories
-(c) 2018 by David Decker - DECKERWEB
+Builder Template Categories · © 2018–2026 David Decker / deckerweb · Final feature release / Letzte Hauptversion: **1.9.0** · Security updates only if needed, through December 31, 2027 at most / Sicherheitsupdates nur bei Bedarf, längstens bis 31.12.2027.

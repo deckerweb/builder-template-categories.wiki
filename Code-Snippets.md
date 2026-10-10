@@ -1,3 +1,5 @@
+> Historical reference / Historische Referenz. For version 1.9.0, see the current [English guide](English) or [deutsche Anleitung](Deutsch). Older snippets and integrations may no longer apply.
+
 Code Snippets for the Builder Template Categories plugin:
 
 * [Add a new integration via filter](https://gist.github.com/deckerweb/cae6d2703400601e2e78be3a27e93cfb)
