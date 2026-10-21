@@ -1,9 +1,19 @@
-**Builder Template Categories 1.9.0**
+## English
 
-- [Home / Start](Home)
-- [Deutsch](Deutsch)
-- [English](English)
-- [Release / Download](https://github.com/deckerweb/builder-template-categories/releases/tag/1.9.0)
-- [Security / Sicherheit](https://github.com/deckerweb/builder-template-categories/blob/master/SECURITY.md)
+- [Home](Home#english)
+- [Getting started](English#requirements-and-installation)
+- [User guide](English#creating-and-assigning-categories)
+- [FAQ by topic](English#faq-by-topic)
+- [Integrations and developers](English#supported-libraries)
+- [Changelog](English#changelog)
+- [Help and security](English#security-and-other-plugins)
 
-[Builder Content Guide](https://github.com/deckerweb/builder-content-guide)
+## Deutsch
+
+- [Startseite](Home#deutsch)
+- [Erste Schritte](Deutsch#voraussetzungen-und-installation)
+- [Anleitung](Deutsch#kategorien-anlegen-und-zuweisen)
+- [Fragen nach Themen](Deutsch#fragen-nach-themen)
+- [Integrationen und Entwickler](Deutsch#unterstützte-bibliotheken)
+- [Changelog](Deutsch#changelog)
+- [Hilfe und Sicherheit](Deutsch#sicherheit-und-weitere-plugins)

@@ -2,9 +2,12 @@
 
 > **Final feature release: 1.9.0.** Development has ended: WordPress and modern builders now cover the plugin’s original tasks, and workflows have changed. Only necessary security updates may follow, **no later than December 31, 2027**. New features and ongoing compatibility maintenance are not planned.
 
-[Deutsch](Deutsch) · [Release and download](https://github.com/deckerweb/builder-template-categories/releases/tag/1.9.0) · [Repository](https://github.com/deckerweb/builder-template-categories)
+[Deutsch](Deutsch) · [Release and download](https://github.com/deckerweb/builder-template-categories/releases/tag/1.9.1) · [Repository](https://github.com/deckerweb/builder-template-categories)
 
 ## Contents
+
+- [Maintenance update 1.9.1](#maintenance-update-191)
+- [Changelog](#changelog)
 
 1. [Purpose and scope](#purpose-and-scope)
 2. [Requirements and installation](#requirements-and-installation)
@@ -16,7 +19,7 @@
 8. [Permissions and privacy](#permissions-and-privacy)
 9. [Updates, deactivation and data](#updates-deactivation-and-data)
 10. [Multisite](#multisite)
-11. [Troubleshooting and common questions](#troubleshooting-and-common-questions)
+11. [FAQ by topic](#faq-by-topic)
 12. [Developer notes](#developer-notes)
 13. [Security and other plugins](#security-and-other-plugins)
 
@@ -26,16 +29,29 @@ Builder Template Categories adds a shared collection of **Builder Categories** t
 
 It organizes existing templates. It does not create layouts, replace a builder or change the conditions that determine where a template appears on your website. Categories are not automatically added to a builder’s internal library filters. Assigning a Builder Category changes neither template content nor display conditions.
 
+## Maintenance update 1.9.1
+
+Version 1.9.1 adds deckerweb Library 1.1.0 and deckerweb Updater 2.2.0 as a maintenance exception. PHP 8.1 or later is now required; WordPress 7.0 remains the minimum. The feature freeze and security maintenance deadline of December 31, 2027 remain unchanged.
+
+The shared Library is available through Add Plugins; it can be hidden in Settings → deckerweb Library. Its online catalog is off by default. Enabling it retrieves a public catalog from GitHub. Installing a selected plugin downloads its approved package; activation is separate. Native updates may contact GitHub and download release ZIPs. These endpoints can see the requesting IP address; no telemetry is added. Public updates need no token.
+
+Shared Library settings survive deactivation and remain by default after uninstall. Removing the final embedding host cleans component caches and temporary files; optional settings deletion follows the Library preference. Other installed plugins, categories and content remain.
+
+This plugin bundles deckerweb Library 1.1.0 and deckerweb Updater 2.2.0 by David Decker – DECKERWEB under GPL-2.0-or-later. Sources: https://github.com/deckerweb/deckerweb-plugin-library and https://github.com/deckerweb/deckerweb-updater.
+
+
+A failed manual single-plugin update can leave the installed plugin deactivated even when its files are preserved. Check the Plugins screen and reactivate it if needed. Native bulk rejection preserved activation in the tested workflow. If Git Updater is active, follow the shared conflict notice; do not permanently disable another update provider until every affected plugin and theme has a reliable replacement.
+
 ## Requirements and installation
 
 - WordPress **7.0 or later**.
-- PHP **8.0 or later**.
+- PHP **8.1 or later**.
 - For builder integrations: the relevant builder or theme and its template library.
 
 These minimum requirements do not promise compatibility with all future releases.
 
 1. Back up your database and plugin files, especially before updating.
-2. Download **`builder-template-categories-1.9.0.zip`** from the [GitHub release](https://github.com/deckerweb/builder-template-categories/releases/tag/1.9.0).
+2. Download **`builder-template-categories-1.9.1.zip`** from the [GitHub release](https://github.com/deckerweb/builder-template-categories/releases/tag/1.9.1).
 3. Install it through **Plugins → Add Plugin → Upload Plugin**, or replace the existing version.
 4. Activate it and open a supported template library.
 
@@ -128,15 +144,21 @@ Single-site activation and network activation are supported. Each website has it
 
 Network activation initializes empty collections. Newly created websites are also handled while the plugin is network-active. Reactivation preserves existing categories.
 
-## Troubleshooting and common questions
+## FAQ by topic
+
+### Setup and visibility
 
 **A menu or the categories are missing.** Check plugin activation, your permissions and whether the relevant library is active. Reload admin after updating. Users without category permissions do not see the category column, filter or submenu.
 
 **The filter appears but the column is missing.** Version 1.9.0 restores the category column after builders customize their column lists. Also check **Screen Options** and any column-management plugin: an explicitly hidden column is not forcibly shown. Make sure you installed the published 1.9.0 package.
 
+### Assignments and counts
+
 **The category exists but filtering returns no results.** Creating a category does not assign it to a template. Check the saved assignment and other filters such as date, search, status or template type. Each template list shows only its own post type.
 
 **Category management shows more items than my builder.** The category collection and WordPress counter span the attached libraries. The template list filters its own post type; see Lists and filters.
+
+### Patterns and compatibility
 
 **The editor contains two category panels.** This is expected for patterns: native Pattern Categories and our Builder Categories are separate taxonomies. Their labels are distinct in 1.9.0.
 
@@ -163,6 +185,20 @@ The integration filter receives and returns an array keyed by integration ID. Ea
 
 Lowering the capability changes access to internal categories. Review roles and REST behavior carefully. Do not casually make the taxonomy public through custom arguments. Historical wiki snippets may depend on earlier integrations and must be checked against 1.9.0.
 
+## Changelog
+
+### 1.9.1 — October 21, 2026
+
+- Shared Library 1.1.0 and Updater 2.2.0, verified update packages and PHP 8.1 minimum.
+- Improved final output escaping and missing bundled translations after locale changes.
+- Feature freeze and security deadline remain unchanged.
+
+### 1.9.0 — October 10, 2026
+
+Final feature release: reduced integrations, Builder Categories labels, a native Patterns menu, restored template columns and the active-library overview.
+
+[Full published changelog](https://github.com/deckerweb/builder-template-categories/blob/master/CHANGELOG.md), including earlier releases.
+
 ## Security and other plugins
 
 Report security issues privately through [GitHub Private Vulnerability Reporting](https://github.com/deckerweb/builder-template-categories/security/advisories/new), if available. Otherwise, first request a private reporting channel through [deckerweb.de/kontakt](https://deckerweb.de/kontakt/). Do not post exploit details or credentials in public issues. See the [security policy](https://github.com/deckerweb/builder-template-categories/blob/master/SECURITY.md).
@@ -176,4 +212,4 @@ Other tools by deckerweb:
 - [Bricks QuickNav](https://github.com/deckerweb/bricks-quicknav).
 - [Breakdance QuickNav](https://github.com/deckerweb/breakdance-quicknav).
 
-*Documentation: version 1.9.0, October 10, 2026.*
+*Documentation: version 1.9.1, October 21, 2026.*

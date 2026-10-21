@@ -2,9 +2,12 @@
 
 > **Letzte Hauptversion: 1.9.0.** Die Entwicklung ist eingestellt: WordPress und moderne Builder übernehmen heute die ursprünglichen Aufgaben des Plugins; Arbeitsabläufe haben sich verändert. Falls erforderlich, folgen ausschließlich Sicherheitsupdates, **längstens bis 31.12.2027**. Neue Funktionen und laufende Kompatibilitätspflege sind nicht vorgesehen.
 
-[English](English) · [Release und Download](https://github.com/deckerweb/builder-template-categories/releases/tag/1.9.0) · [Repository](https://github.com/deckerweb/builder-template-categories)
+[English](English) · [Release und Download](https://github.com/deckerweb/builder-template-categories/releases/tag/1.9.1) · [Repository](https://github.com/deckerweb/builder-template-categories)
 
 ## Inhaltsverzeichnis
+
+- [Wartungsupdate 1.9.1](#wartungsupdate-191)
+- [Changelog](#changelog)
 
 1. [Zweck und Grenzen](#zweck-und-grenzen)
 2. [Voraussetzungen und Installation](#voraussetzungen-und-installation)
@@ -16,7 +19,7 @@
 8. [Berechtigungen und Datenschutz](#berechtigungen-und-datenschutz)
 9. [Update, Deaktivierung und Daten](#update-deaktivierung-und-daten)
 10. [Multisite](#multisite)
-11. [Probleme und häufige Fragen](#probleme-und-häufige-fragen)
+11. [Fragen nach Themen](#fragen-nach-themen)
 12. [Entwicklerhinweise](#entwicklerhinweise)
 13. [Sicherheit und weitere Plugins](#sicherheit-und-weitere-plugins)
 
@@ -26,16 +29,29 @@ Builder Template Categories ergänzt einen gemeinsamen Bestand an **Builder-Kate
 
 Das Plugin organisiert vorhandene Vorlagen. Es erstellt keine Layouts, ersetzt keinen Builder und ändert nicht die Bedingungen, unter denen ein Template auf der Website ausgegeben wird. Kategorien werden nicht automatisch in die internen Bibliotheksfilter eines Builders übernommen. Die Zuordnung einer Builder-Kategorie verändert weder Inhalt noch Darstellungsbedingungen eines Templates.
 
+## Wartungsupdate 1.9.1
+
+Version 1.9.1 ergänzt deckerweb Library 1.1.0 und deckerweb Updater 2.2.0 als ausdrücklich zugelassene Wartungsausnahme. Erforderlich ist jetzt PHP 8.1 oder neuer; WordPress 7.0 bleibt die Mindestversion. Der Funktionsstopp und das Ende möglicher Sicherheitsupdates am 31.12.2027 bleiben bestehen.
+
+Die gemeinsame Library ist über Plugins hinzufügen erreichbar und unter Einstellungen → deckerweb Library ausblendbar. Ihr Online-Katalog ist standardmäßig ausgeschaltet. Wird er eingeschaltet, wird ein öffentlicher Katalog von GitHub geladen. Die Installation eines ausgewählten Plugins lädt dessen freigegebenes Paket; die Aktivierung ist ein eigener Schritt. Native Updates können GitHub kontaktieren und Release-ZIPs herunterladen. Dabei sieht die Gegenstelle die anfragende IP-Adresse; Telemetrie wird nicht ergänzt. Öffentliche Updates benötigen kein Token.
+
+Gemeinsame Library-Einstellungen bleiben bei Deaktivierung und standardmäßig bei Deinstallation erhalten. Die Entfernung des letzten einbindenden Plugins bereinigt Komponenten-Caches und temporäre Dateien; eine optionale Einstellungslöschung richtet sich nach der Library-Vorgabe. Andere installierte Plugins, Kategorien und Inhalte bleiben erhalten.
+
+Enthalten sind deckerweb Library 1.1.0 und deckerweb Updater 2.2.0 von David Decker – DECKERWEB unter GPL-2.0-or-later. Quellen: https://github.com/deckerweb/deckerweb-plugin-library und https://github.com/deckerweb/deckerweb-updater.
+
+
+Ein fehlgeschlagenes manuelles Einzelupdate kann das Plugin trotz erhaltener Dateien deaktiviert zurücklassen. Prüfe die Plugins-Seite und aktiviere es gegebenenfalls erneut. Beim getesteten abgelehnten Sammelupdate blieb die Aktivierung erhalten. Ist Git Updater aktiv, beachte den gemeinsamen Konflikthinweis; deaktiviere einen anderen Update-Anbieter erst dauerhaft, wenn alle betroffenen Plugins und Themes anderweitig zuverlässig versorgt sind.
+
 ## Voraussetzungen und Installation
 
 - WordPress **7.0 oder neuer**.
-- PHP **8.0 oder neuer**.
+- PHP **8.1 oder neuer**.
 - Für Builder-Integrationen: der jeweilige Builder beziehungsweise das Theme und dessen Vorlagenbibliothek.
 
 Die Mindestversionen sind keine Zusage für die Kompatibilität mit allen zukünftigen Versionen.
 
 1. Datenbank und Plugin-Dateien sichern, insbesondere vor einem Update.
-2. Die Datei **`builder-template-categories-1.9.0.zip`** aus dem [GitHub-Release](https://github.com/deckerweb/builder-template-categories/releases/tag/1.9.0) herunterladen.
+2. Die Datei **`builder-template-categories-1.9.1.zip`** aus dem [GitHub-Release](https://github.com/deckerweb/builder-template-categories/releases/tag/1.9.1) herunterladen.
 3. Unter **Plugins → Installieren → Plugin hochladen** installieren beziehungsweise die bestehende Version ersetzen.
 4. Aktivieren und eine unterstützte Vorlagenbibliothek öffnen.
 
@@ -128,15 +144,21 @@ Einzelaktivierung und Netzwerkaktivierung werden unterstützt. Jede Website hat 
 
 Bei Netzwerkaktivierung werden leere Sammlungen initialisiert. Neu angelegte Websites werden bei aktivem Netzwerk-Plugin ebenfalls berücksichtigt. Bestehende Kategorien bleiben bei erneuter Aktivierung erhalten.
 
-## Probleme und häufige Fragen
+## Fragen nach Themen
+
+### Einrichtung und Sichtbarkeit
 
 **Ein Menüpunkt oder die Kategorien fehlen.** Prüfe die Plugin-Aktivierung, deine Berechtigung und ob die betreffende Bibliothek aktiv ist. Lade den Admin nach einem Update neu. Benutzer ohne Kategorienberechtigung sehen weder die Spalte noch den Filter oder das Kategorien-Untermenü.
 
 **Der Filter erscheint, aber die Spalte fehlt.** Version 1.9.0 ergänzt die Spalte auch nach einer angepassten Builder-Spaltenliste. Prüfe zusätzlich **Ansicht anpassen** und gegebenenfalls ein Plugin zur Spaltenverwaltung: Eine dort ausdrücklich versteckte Spalte wird nicht zwangsweise eingeblendet. Stelle sicher, dass du das veröffentlichte 1.9.0-Paket verwendest.
 
+### Zuordnungen und Zähler
+
 **Die Kategorie ist angelegt, aber es gibt keine Treffer.** Eine angelegte Kategorie ist noch keiner Vorlage zugewiesen. Prüfe die Zuordnung, den gespeicherten Zustand und weitere Filter wie Datum, Suche, Status oder Template-Typ. Die aktuelle Liste zeigt nur ihren eigenen Beitragstyp.
 
 **Die Kategorienverwaltung zeigt mehr Einträge als mein Builder.** Der Kategorienbestand und der WordPress-Zähler gelten über die angebundenen Bibliotheken hinweg. Die Template-Liste filtert dagegen ihren jeweiligen Beitragstyp; siehe den Abschnitt zu Übersichten und Filtern.
+
+### Patterns und Kompatibilität
 
 **Im Editor stehen zweimal Kategorien.** Das ist bei Patterns erwartbar: WordPress-Vorlagen-Kategorien und unsere Builder-Kategorien sind zwei unabhängige Taxonomien. In 1.9.0 sind sie eindeutig beschriftet.
 
@@ -163,6 +185,20 @@ Der Integrationsfilter erhält und liefert ein Array mit Integrations-IDs als Sc
 
 Eine abgesenkte Berechtigung verändert den Zugriff auch auf die internen Kategorien. Prüfe Rollen und REST-Verhalten sorgfältig. Veröffentliche die Taxonomie nicht leichtfertig über angepasste Argumente. Historische Snippets im Wiki können frühere Integrationen voraussetzen und müssen gegen 1.9.0 geprüft werden.
 
+## Changelog
+
+### 1.9.1 — 21. Oktober 2026
+
+- Gemeinsame Library 1.1.0 und Updater 2.2.0, geprüfte Update-Pakete und PHP 8.1 als Mindestversion.
+- Abschließende Ausgabeabsicherung und fehlende mitgelieferte Übersetzungen nach Sprachwechseln verbessert.
+- Funktionsstopp und Sicherheitsfrist bleiben bestehen.
+
+### 1.9.0 — 10. Oktober 2026
+
+Letzte Hauptfunktionsversion: reduzierte Integrationen, Builder-Kategorien, natives Vorlagen-Menü, ergänzte Template-Spalten und Übersicht aktiver Bibliotheken.
+
+[Deutsches Änderungsprotokoll](https://github.com/deckerweb/builder-template-categories/blob/master/CHANGELOG-de.md) · [Vollständige Veröffentlichungshistorie einschließlich früherer Versionen (Englisch)](https://github.com/deckerweb/builder-template-categories/blob/master/CHANGELOG.md).
+
 ## Sicherheit und weitere Plugins
 
 Sicherheitsprobleme bitte vertraulich melden: über [GitHub Private Vulnerability Reporting](https://github.com/deckerweb/builder-template-categories/security/advisories/new), sofern verfügbar, ansonsten über [deckerweb.de/kontakt](https://deckerweb.de/kontakt/) zunächst einen privaten Meldeweg anfragen. Keine Exploit-Details oder Zugangsdaten in öffentlichen Issues veröffentlichen. Details: [Sicherheitsrichtlinie](https://github.com/deckerweb/builder-template-categories/blob/master/SECURITY.md).
@@ -176,4 +212,4 @@ Weitere Helfer von deckerweb:
 - [Bricks QuickNav](https://github.com/deckerweb/bricks-quicknav).
 - [Breakdance QuickNav](https://github.com/deckerweb/breakdance-quicknav).
 
-*Dokumentationsstand: Version 1.9.0, 10. Oktober 2026.*
+*Dokumentationsstand: Version 1.9.1, 21. Oktober 2026.*
