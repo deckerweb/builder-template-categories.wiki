@@ -2,10 +2,11 @@
 
 > **Final feature release: 1.9.0.** Development has ended: WordPress and modern builders now cover the plugin’s original tasks, and workflows have changed. Only necessary security updates may follow, **no later than December 31, 2027**. New features and ongoing compatibility maintenance are not planned.
 
-[Deutsch](Deutsch) · [Release and download](https://github.com/deckerweb/builder-template-categories/releases/tag/1.9.1) · [Repository](https://github.com/deckerweb/builder-template-categories)
+[Deutsch](Deutsch) · [Release and download](https://github.com/deckerweb/builder-template-categories/releases/tag/1.9.2) · [Repository](https://github.com/deckerweb/builder-template-categories)
 
 ## Contents
 
+- [Maintenance update 1.9.2](#maintenance-update-192)
 - [Maintenance update 1.9.1](#maintenance-update-191)
 - [Changelog](#changelog)
 
@@ -29,6 +30,10 @@ Builder Template Categories adds a shared collection of **Builder Categories** t
 
 It organizes existing templates. It does not create layouts, replace a builder or change the conditions that determine where a template appears on your website. Categories are not automatically added to a builder’s internal library filters. Assigning a Builder Category changes neither template content nor display conditions.
 
+## Maintenance update 1.9.2
+
+Updater 2.2.1 fixes update handling when older updater copies are also loaded. Library 1.1.0, features, settings and minimum requirements remain unchanged.
+
 ## Maintenance update 1.9.1
 
 Version 1.9.1 adds deckerweb Library 1.1.0 and deckerweb Updater 2.2.0 as a maintenance exception. PHP 8.1 or later is now required; WordPress 7.0 remains the minimum. The feature freeze and security maintenance deadline of December 31, 2027 remain unchanged.
@@ -37,7 +42,7 @@ The shared Library is available through Add Plugins; it can be hidden in Setting
 
 Shared Library settings survive deactivation and remain by default after uninstall. Removing the final embedding host cleans component caches and temporary files; optional settings deletion follows the Library preference. Other installed plugins, categories and content remain.
 
-This plugin bundles deckerweb Library 1.1.0 and deckerweb Updater 2.2.0 by David Decker – DECKERWEB under GPL-2.0-or-later. Sources: https://github.com/deckerweb/deckerweb-plugin-library and https://github.com/deckerweb/deckerweb-updater.
+This plugin bundles deckerweb Library 1.1.0 and deckerweb Updater 2.2.1 by David Decker – DECKERWEB under GPL-2.0-or-later. Sources: https://github.com/deckerweb/deckerweb-plugin-library and https://github.com/deckerweb/deckerweb-updater.
 
 
 A failed manual single-plugin update can leave the installed plugin deactivated even when its files are preserved. Check the Plugins screen and reactivate it if needed. Native bulk rejection preserved activation in the tested workflow. If Git Updater is active, follow the shared conflict notice; do not permanently disable another update provider until every affected plugin and theme has a reliable replacement.
@@ -51,7 +56,7 @@ A failed manual single-plugin update can leave the installed plugin deactivated 
 These minimum requirements do not promise compatibility with all future releases.
 
 1. Back up your database and plugin files, especially before updating.
-2. Download **`builder-template-categories-1.9.1.zip`** from the [GitHub release](https://github.com/deckerweb/builder-template-categories/releases/tag/1.9.1).
+2. Download **`builder-template-categories-1.9.2.zip`** from the [GitHub release](https://github.com/deckerweb/builder-template-categories/releases/tag/1.9.2).
 3. Install it through **Plugins → Add Plugin → Upload Plugin**, or replace the existing version.
 4. Activate it and open a supported template library.
 
@@ -187,6 +192,10 @@ Lowering the capability changes access to internal categories. Review roles and 
 
 ## Changelog
 
+### 1.9.2 — October 22, 2026
+
+**Fixed:** Reliable GitHub updates when another plugin has already loaded an older deckerweb Updater.
+
 ### 1.9.1 — October 21, 2026
 
 - Shared Library 1.1.0 and Updater 2.2.0, verified update packages and PHP 8.1 minimum.
@@ -212,4 +221,4 @@ Other tools by deckerweb:
 - [Bricks QuickNav](https://github.com/deckerweb/bricks-quicknav).
 - [Breakdance QuickNav](https://github.com/deckerweb/breakdance-quicknav).
 
-*Documentation: version 1.9.1, October 21, 2026.*
+*Documentation: version 1.9.2, October 22, 2026.*
