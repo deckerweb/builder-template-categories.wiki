@@ -18,7 +18,7 @@ Shared Builder Categories for supported WordPress template libraries. / Gemeinsa
 
 [Vollständige Anleitung](Deutsch) — Installation, Alltag, Fragen nach Themen, Integrationen, Changelog und Sicherheit in einem Dokument.
 
-[Download 1.9.2](https://github.com/deckerweb/builder-template-categories/releases/tag/1.9.2) · [Builder Content Guide](https://github.com/deckerweb/builder-content-guide)
+[Download 1.9.3](https://github.com/deckerweb/builder-template-categories/releases/tag/1.9.3) · [Builder Content Guide](https://github.com/deckerweb/builder-content-guide)
 
 ## Historical references / Historische Referenzen
 

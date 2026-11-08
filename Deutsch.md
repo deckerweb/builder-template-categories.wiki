@@ -2,10 +2,11 @@
 
 > **Letzte Hauptversion: 1.9.0.** Die Entwicklung ist eingestellt: WordPress und moderne Builder übernehmen heute die ursprünglichen Aufgaben des Plugins; Arbeitsabläufe haben sich verändert. Falls erforderlich, folgen ausschließlich Sicherheitsupdates, **längstens bis 31.12.2027**. Neue Funktionen und laufende Kompatibilitätspflege sind nicht vorgesehen.
 
-[English](English) · [Release und Download](https://github.com/deckerweb/builder-template-categories/releases/tag/1.9.2) · [Repository](https://github.com/deckerweb/builder-template-categories)
+[English](English) · [Release und Download](https://github.com/deckerweb/builder-template-categories/releases/tag/1.9.3) · [Repository](https://github.com/deckerweb/builder-template-categories)
 
 ## Inhaltsverzeichnis
 
+- [Wartungsupdate 1.9.3](#wartungsupdate-193)
 - [Wartungsupdate 1.9.2](#wartungsupdate-192)
 - [Wartungsupdate 1.9.1](#wartungsupdate-191)
 - [Changelog](#changelog)
@@ -29,6 +30,10 @@
 Builder Template Categories ergänzt einen gemeinsamen Bestand an **Builder-Kategorien** für die unterstützten Vorlagenbibliotheken im WordPress-Admin. Damit lassen sich beispielsweise Kopfzeilen, Landingpages oder Inhaltsblöcke zuordnen und in Listen wiederfinden.
 
 Das Plugin organisiert vorhandene Vorlagen. Es erstellt keine Layouts, ersetzt keinen Builder und ändert nicht die Bedingungen, unter denen ein Template auf der Website ausgegeben wird. Kategorien werden nicht automatisch in die internen Bibliotheksfilter eines Builders übernommen. Die Zuordnung einer Builder-Kategorie verändert weder Inhalt noch Darstellungsbedingungen eines Templates.
+
+## Wartungsupdate 1.9.3
+
+deckerweb Library auf 1.3.0 und Updater auf 2.4.0 aktualisiert: normale Updates unabhängig vom Katalog, begrenzte Downloads und strengere Paketprüfung.
 
 ## Wartungsupdate 1.9.2
 
@@ -56,7 +61,7 @@ Ein fehlgeschlagenes manuelles Einzelupdate kann das Plugin trotz erhaltener Dat
 Die Mindestversionen sind keine Zusage für die Kompatibilität mit allen zukünftigen Versionen.
 
 1. Datenbank und Plugin-Dateien sichern, insbesondere vor einem Update.
-2. Die Datei **`builder-template-categories-1.9.2.zip`** aus dem [GitHub-Release](https://github.com/deckerweb/builder-template-categories/releases/tag/1.9.2) herunterladen.
+2. Die Datei **`builder-template-categories-1.9.3.zip`** aus dem [GitHub-Release](https://github.com/deckerweb/builder-template-categories/releases/tag/1.9.3) herunterladen.
 3. Unter **Plugins → Installieren → Plugin hochladen** installieren beziehungsweise die bestehende Version ersetzen.
 4. Aktivieren und eine unterstützte Vorlagenbibliothek öffnen.
 
@@ -192,6 +197,10 @@ Eine abgesenkte Berechtigung verändert den Zugriff auch auf die internen Katego
 
 ## Changelog
 
+### 1.9.3 · 2026-11-09
+
+- **Behoben:** deckerweb Library auf 1.3.0 und Updater auf 2.4.0 aktualisiert: normale Updates unabhängig vom Katalog, begrenzte Downloads und strengere Paketprüfung.
+
 ### 1.9.2 — 22. Oktober 2026
 
 **Behoben:** Zuverlässige GitHub-Updates, auch wenn ein anderes Plugin zuvor einen älteren deckerweb Updater geladen hat.
@@ -221,4 +230,4 @@ Weitere Helfer von deckerweb:
 - [Bricks QuickNav](https://github.com/deckerweb/bricks-quicknav).
 - [Breakdance QuickNav](https://github.com/deckerweb/breakdance-quicknav).
 
-*Dokumentationsstand: Version 1.9.2, 22. Oktober 2026.*
+*Dokumentationsstand: Version 1.9.3, 9. November 2026.*
